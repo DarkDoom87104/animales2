@@ -1,0 +1,55 @@
+.animales{
+    display: flex;          
+    align-items:center;     
+    gap: 10px;
+    margin: 20px ;
+
+}
+
+.info{
+    width: 350px;
+    height: 300px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nombre{
+    text-align: center;
+}
+
+.info{
+    padding: 10px;
+    text-align: justify;
+    
+}
+
+.contenedor{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info:hover{
+    .nombre{
+        color: #88dc65;
+    }
+}
+
+.sonido{
+    width: 200px;
+    height: 30px;
+    background-color: #88dc65;
+    border: none;
+    border-radius: 10px;
+
+    transition: all 0.5 ease;
+}
+
+.sonido:hover{
+    background-color: #fff;
+    color: #f00;
+    border-color: #000;
+    border: solid;
+    
+}

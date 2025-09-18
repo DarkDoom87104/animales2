@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dia de los animales</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+
+    <audio id="gato" src="audios/gato.wav"></audio>
+    <audio id="leon" src="audios/leon.wav"></audio>
+    <audio id="tigre" src="audios/tigre.wav"></audio>
+    <audio id="leopardo" src="audios/leopardo.wav"></audio>
+    <audio id="jaguar" src="audios/jaguar.wav"></audio>
+
+
+    <div class="bloque_titulo">
+        <h1 class="titulo">Dia de los animales</h1>
+        <h3 class="fecha">4 de octubre</h3>
+    </div>
+
+    <div class="opciones">
+        <button class="boton" onclick="location.href='index.html'">Informacion Basica</button>
+        <button class="boton" onclick="location.href='importancia.html'">Importancia</button>
+        <button class="boton" onclick="location.href='problemas.html'">Problemas</button>
+        <button class="boton" onclick="location.href='quehacer.html'">Que hacer</button>
+        <button class="boton" >Animales</button>
+    </div>
+
+    <div class="contenedor">
+            <div class="animales">
+                <img class="imagen" src="img/jaguar.jpeg" width="200" height="300"/>
+                <div class="info">
+                    <h2 class="nombre">Jaguar</h2>
+                    <p class="datos">Felino robusto y musculoso de América, especialmente en selvas de México, Centroamérica y Sudamérica. Tiene manchas en forma de rosetas y una mordida extremadamente fuerte, capaz de atravesar caparazones de tortugas. Es solitario y excelente nadador, cazando tanto en tierra como en agua.</p>
+
+                    <button class="sonido" onclick="document.getElementById('jaguar').play()">sonido</button>
+                </div>
+        </div>
+
+        <div class="animales">
+                <img class="imagen" src="img/leon.jpeg" width="200" height="300"/>
+                <div class="info">
+                    <h2 class="nombre">Leon</h2>
+                    <p class="datos">Felino grande y musculoso, conocido como el “rey de la selva” aunque vive en sabanas. Es social, formando manadas donde los machos protegen el territorio y las hembras cazan. Su melena lo distingue y sirve para atraer a las hembras y asustar rivales. Se alimenta de grandes herbívoros..</p>
+                    <button class="sonido" onclick="document.getElementById('leon').play()">sonido</button>
+                </div>
+        </div>
+
+        <div class="animales">
+                <img class="imagen" src="img/gato.gif" width="200" height="300"/>
+                <div class="info">
+                    <h2 class="nombre">Gato Domestico</h2>
+                    <p class="datos">Felino pequeño que convive con humanos en casas y ciudades, aunque también puede vivir en estado semi-salvaje. Es muy ágil, curioso y territorial. Se alimenta principalmente de alimentos preparados por humanos, aunque mantiene instintos cazadores de roedores y aves pequeñas. Su sociabilidad varía: algunos son muy afectuosos y otros más independientes. Existen muchas razas con distintos colores, tamaños y pelajes.</p>
+                    <button class="sonido" onclick="document.getElementById('gato').play()">sonido</button>
+                </div>
+        </div>
+
+        <div class="animales">
+                <img class="imagen" src="img/leopardo.jpg" width="200" height="300"/>
+                <div class="info">
+                    <h2 class="nombre">Leopardo</h2>
+                    <p class="datos">Felino ágil y sigiloso, con manchas en forma de roseta. Habita África y Asia en selvas, sabanas y montañas. Es solitario, trepa árboles para descansar y guardar presas. Caza de noche y se adapta a distintos hábitats, siendo muy resistente y flexible.</p>
+                    <button class="sonido" onclick="document.getElementById('leopardo').play()">sonido</button>
+                </div>
+        </div>
+
+        <div class="animales">
+                <img class="imagen" src="img/tigre.jpeg" width="200" height="300"/>
+                <div class="info">
+                    <h2 class="nombre">tigre</h2>
+                    <p class="datos">El felino más grande del mundo, con pelaje anaranjado y rayas negras únicas en cada individuo. Habita selvas y bosques de Asia. Es solitario y cazador nocturno, alimentándose de ciervos, jabalíes y otros mamíferos. Su fuerza y sigilo lo hacen un depredador formidable.</p>
+                    <button class="sonido" onclick="document.getElementById('tigre').play()">sonido</button>
+                </div>
+        </div>
+    </div>
+
+</body>
+</html>
